@@ -2,6 +2,8 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [Scaff Search](https://github.com/scaff-search/scaff-search): Free meta-search MCP server hosted at `https://search.scaff.dev/mcp`. Queries multiple engines and returns title, URL and snippet as JSON. No API key, no signup, no install — connect with just the URL. Transport: Streamable HTTP. Auth: none. Docs: https://search.scaff.dev/docs/agents. Official MCP Registry id `io.github.scaff-search/scaff-search`.
+
 - [Job Opportunities API (JOA)](https://github.com/lucagiftzek/joa-mcp): Remote Streamable HTTP MCP server (`https://api.jobopportunitiesapi.org/mcp`) for searching live job postings collected from employers' own career sites, with company hiring trends and a change feed. Free plan; the coverage tool needs no key.
 
 - [FlashData MCP](https://github.com/flashdatadev/flashdata-mcp): Official local stdio and hosted Streamable HTTP MCP server (`https://data.flashdata.dev/mcp`) for real-time Google Search (Web, News, Images, Shopping, Videos, Places), timestamped YouTube transcripts/metadata, and cloud video downloads (free trial, no credit card required).
